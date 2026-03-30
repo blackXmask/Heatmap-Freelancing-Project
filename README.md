@@ -1,6 +1,6 @@
 # Lottery Heat Map Visualizer
 
-A standalone Windows desktop application for visualizing lottery draw data across all 50 US states with interactive, color-coded heat maps.
+A standalone Windows desktop application for visualizing lottery draw data across all states with interactive, color-coded heat maps.
 
 ## Quick Start
 
