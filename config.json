@@ -1,0 +1,23 @@
+{
+  "default_settings": {
+    "watch_folder": "",
+    "auto_refresh_interval": 30,
+    "default_metric": "Draw Frequency",
+    "default_color_scheme": "Red-Yellow-Green",
+    "default_date_range_days": 30,
+    "map_center": [39.8283, -98.5795],
+    "map_zoom": 4,
+    "window_size": [1400, 900]
+  },
+  "supported_file_extensions": [".csv", ".txt", ".xlsx", ".xls", ".xlsm"],
+  "supported_encodings": ["utf-8", "latin-1", "cp1252", "iso-8859-1"],
+  "supported_separators": [",", ";", "\t", "|"],
+  "column_mappings": {
+    "state": ["state", "states", "st", "province", "region"],
+    "date": ["date", "draw_date", "drawing_date", "drawdate", "date_drawn", "day"],
+    "number": ["number", "numbers", "draw", "drawing", "result", "results", 
+               "winning_number", "winning_numbers", "digit", "digits"],
+    "game_type": ["game", "game_type", "type", "lottery", "draw_type", "game_name"],
+    "payout": ["payout", "prize", "amount", "jackpot", "winnings", "top_prize"]
+  }
+}

@@ -1,0 +1,19 @@
+# Lottery Heat Map Application - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core GUI Framework
+PyQt6>=6.4.0
+PyQt6-WebEngine>=6.4.0
+
+# Data Processing
+pandas>=1.5.0
+numpy>=1.23.0
+openpyxl>=3.0.10  # For Excel file support
+xlrd>=2.0.1       # For older Excel files
+
+# Mapping and Visualization
+folium>=0.14.0
+branca>=0.6.0
+
+# Build Tools (for creating executable)
+pyinstaller>=5.13.0
